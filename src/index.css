@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-dark: #004D73;
+  --color-primary: #006699;
+  --color-primary-soft: #DCEEF5;
+  --color-secondary-green: #006633;
+  --color-accent-gold: #FFCC00;
+  --color-accent-orange: #FF6600;
+  --color-neutral-bg: #FFFFFF;
+  --color-neutral-light: #F5F8FA;
+  --color-text-dark: #16232B;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Nunito", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom styles for waves and decorative elements */
+.wave-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wave-bottom svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 60px;
+}
+
+/* Hide scrollbar but keep functional scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

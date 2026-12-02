@@ -1,0 +1,6 @@
+{
+  "name": "TK PAUD Aisyiyah Mentari",
+  "description": "Website profil, pendaftaran (SPMB), dan kalkulator biaya interaktif untuk TK/PAUD bernuansa keagamaan Muhammadiyah Islam Berkemajuan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
